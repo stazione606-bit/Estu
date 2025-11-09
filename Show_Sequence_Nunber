@@ -1,0 +1,28 @@
+n0: int
+n1: float
+w = 1
+
+y = float(input("Digite um numero inteiro: "))
+
+
+while True:
+	n0 = y // w
+	n1 = y - (n0 * w) 
+	
+	if n1 < 0:
+		w = w + 1
+		
+	elif n1 > 0:
+		print("O numero digitado nao e inteiro. Por favor tente novamente")
+	    	
+		y = float(input("Digite um numero inteiro: "))
+		w = 1
+		
+	else:
+		break
+
+print("Sequencia do numero digitado:")
+
+y = y + 1
+
+print(y)    
